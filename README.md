@@ -6,4 +6,4 @@ Open the page: `index.html` (published with GitHub Pages).
 
 Companion to the poster "Temporal Trends and Spatial Patterns in Maternal Healthcare Utilisation across India: Evidence from National Family Health Surveys" (Anjali Yadav, Priya Gupta, Anirban Chakraborti; CDSA 2027, UPES Dehradun).
 
-The page shows only aggregate, survey-weighted state values. No individual-level NFHS data are included. NFHS data: International Institute for Population Sciences (IIPS) and ICF, accessed through The DHS Program.
+The page shows only aggregate, survey-weighted state values. No individual-level NFHS data are included. NFHS data: International Institute for Population Sciences (IIPS) and ICF, obtained from IIPS through the NFHS data portal.
